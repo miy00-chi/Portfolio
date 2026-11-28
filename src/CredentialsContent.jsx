@@ -1,5 +1,15 @@
 const credentials = [
   {
+    title: "IT Specialist - JavaScript",
+    subtitle: "Pearson",
+    image: "it-specialist-javascript.png",
+  },
+  {
+    title: "IT Specialist - HTML and CSS",
+    subtitle: "Pearson",
+    image: "it-specialist-html-css.png",
+  },
+  {
     title: "PMI Project Management Ready",
     subtitle: "PMI 2026",
     image: "PMI.png",
@@ -49,15 +59,17 @@ export default function CredentialsContent() {
             <div className="credential-details">
               <h2 className="credential-title">{title}</h2>
               <p className="credential-subtitle">{subtitle}</p>
-              <a
-                className="credential-verify-button"
-                href={verifyUrl}
-                target="_blank"
-                rel="noreferrer"
-                onMouseEnter={handleVerifyHover}
-              >
-                Verify
-              </a>
+              {verifyUrl && (
+                <a
+                  className="credential-verify-button"
+                  href={verifyUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  onMouseEnter={handleVerifyHover}
+                >
+                  Verify
+                </a>
+              )}
             </div>
           </li>
         ))}
