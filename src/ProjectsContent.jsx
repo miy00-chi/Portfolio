@@ -62,15 +62,15 @@ const uiUxProjects = [
 ];
 
 const graphicDesigns = [
-  { label: "Character illustration, April 30, 2024", src: "/assets/projects/graphicdesign/4.30.2024.jpg", layout: "art430" },
-  { label: "Blue character illustration, March 25, 2024", src: "/assets/projects/graphicdesign/3.25.2024.jpg", layout: "art325" },
-  { label: "Portrait illustration, February 7, 2024", src: "/assets/projects/graphicdesign/2.7.2024.jpg", layout: "art207" },
-  { label: "Flora & Fauna information poster", src: "/assets/projects/graphicdesign/infographics.jpg", layout: "flora" },
-  { label: "Rewired event poster", src: "/assets/projects/graphicdesign/wmaPoster.png", layout: "rewired" },
-  { label: "ICAF 21 event banner", src: "/assets/projects/graphicdesign/ticaplogo.png", layout: "banner" },
-  { label: "Gender equality poster", src: "/assets/projects/graphicdesign/researchPoster.png", layout: "gender" },
-  { label: "ICAF 21 logo", src: "/assets/projects/graphicdesign/capstonelogo.png", layout: "capstone" },
-  { label: "Event identity artwork", src: "/assets/projects/graphicdesign/logoproposal.png", layout: "event" },
+  { label: "Character illustration", src: "/assets/projects/graphicdesign/4.30.2024.jpg", layout: "art430" },
+  { label: "Character illustration", src: "/assets/projects/graphicdesign/3.25.2024.jpg", layout: "art325" },
+  { label: "Character illustration", src: "/assets/projects/graphicdesign/2.7.2024.jpg", layout: "art207" },
+  { label: "Gender Equality Awareness Infographic Poster", src: "/assets/projects/graphicdesign/infographics.jpg", layout: "flora" },
+  { label: "Ticap Promotion Poster Proposal", src: "/assets/projects/graphicdesign/wmaPoster.png", layout: "rewired" },
+  { label: "Ticap Logo Banner - For Capstone Awards Celebration", src: "/assets/projects/graphicdesign/ticaplogo.png", layout: "banner" },
+  { label: "Research Poster of Capstone Project: BioSnap", src: "/assets/projects/graphicdesign/researchPoster.png", layout: "gender" },
+  { label: "Team Logo of Pixel Core", src: "/assets/projects/graphicdesign/capstonelogo.png", layout: "capstone" },
+  { label: "Ticap Logo Proposal", src: "/assets/projects/graphicdesign/logoproposal.png", layout: "event" },
 ];
 
 function ProjectImage({ src, label, className = "", onViewImage }) {
