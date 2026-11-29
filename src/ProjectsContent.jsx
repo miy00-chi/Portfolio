@@ -25,7 +25,7 @@ const developmentProjects = [
   },
   {
     name: "ITSO Equipment Management System",
-    role: "Project Manager | QA | Backend Developer",
+    role: "Full-Stack Developer",
     description:
       "An equipment management dashboard for tracking inventory, availability, borrow requests, returns, and maintenance for the ITSO office.",
     image: "/assets/projects/development/itso.png",
